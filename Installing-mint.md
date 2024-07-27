@@ -1,17 +1,15 @@
-# Installing mint
-
 Currently, mint is more of a pet-project than anything official, so it isn't available from any package managers.
 It must be downloaded from the [github repo](https://github.com/Eric-McKinney/mint) and be built from source.
 The following steps are for linux systems. If you are using windows or mac, the numbered steps should be the same,
 but the way the steps are followed will likely be different.
 
-## Prerequisites
+# Prerequisites
 
 - make
 - gcc
 - unzip (or some other way to extract zip files)
 
-## Steps
+# Steps
 
 1. From the github repo, click the "code" button.
 
