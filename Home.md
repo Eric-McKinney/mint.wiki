@@ -2,27 +2,16 @@
 
 Welcome to the mint wiki! This wiki strives to be a comprehensive guide to mint for end users and developers.
 
-Table of Contents:
-
-- [What is mint?](#what-is-mint)
-- [About this wiki](#about-this-wiki)
-- [Topics](#topics)
-    - [Installing mint](#installing-mint)
-    - [Using mint](#using-mint)
-    - [Customizing mint](#customizing-mint)
-    - [Requesting features](#requesting-features)
-    - [Requesting documentation](#requesting-documentation)
-    - [Reporting bugs](#reporting-bugs)
-    - [Contributing to mint](#contributing-to-mint)
-
-## What is mint?
+# What is mint?
 
 In a nutshell, mint is a command line calculator. It supports basic arithmetic as well as variables and functions.
 The name is an abbreviation for math interpreter (as in interpreted language).
 
-## About this wiki
+# About this wiki
 
-There are topics listed below
+This page is the wiki's home page. There are several other pages in the wiki which are grouped under topics (shown below).
+This wiki is meant to be accessible for everyone. If you would like to suggest an improvement for this wiki or request 
+additional information, see the [requesting documentation](#requesting-documentation) topic.
 
 ## Topics
 
