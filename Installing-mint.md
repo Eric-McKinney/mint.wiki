@@ -13,7 +13,7 @@ but the way the steps are followed will likely be different.
 
 # Steps
 
-1. From the github repo, click the "code" button.
+1. From the [github repo](https://github.com/Eric-McKinney/mint), click the "code" button.
 
 ![image](https://github.com/user-attachments/assets/03d9162f-bfc3-4192-81c7-33d98087161a)
 
