@@ -15,7 +15,7 @@ additional information, see the [requesting documentation](#requesting-documenta
 
 ## Topics
 
-### Installing mint
+### [Installing mint](Installing-mint)
 
 > Learn how to install mint
 
