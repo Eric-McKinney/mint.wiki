@@ -17,7 +17,7 @@ additional information, see the [requesting documentation](#requesting-documenta
 
 ### [Installing mint](Installing-mint)
 
-> Learn how to install mint
+> Step-by-step instructions on how to install mint.
 
 ### Using mint
 
@@ -33,11 +33,11 @@ additional information, see the [requesting documentation](#requesting-documenta
 
 ### Requesting documentation
 
-> Feel like this wiki or other documentation is missing something? Learn how to put in a documentation request.
+> Feel like this wiki or other documentation can be improved? Learn how to put in a documentation request.
 
 ### Reporting bugs
 
-> Notice something isn't quite right? Learn how to report it.
+> Notice mint isn't behaving quite right? Learn how to report it.
 
 ### Contributing to mint
 
