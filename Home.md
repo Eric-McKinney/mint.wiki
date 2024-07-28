@@ -23,7 +23,7 @@ additional information, see the [requesting documentation](#requesting-documenta
 
 > Learn about mint's features and how to use them.
 
-### Customizing mint
+### [Customizing mint](Customizing-mint)
 
 > Learn how to modify mint's appearance or functionality.
 
