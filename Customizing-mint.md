@@ -1,3 +1,5 @@
+# Status quo
+
 Currently there are no easy ways to customize mint. I do have plans to add some though. I'll update this page when I add some sort of customization.
 
 If you have any ideas or things you'd like to see for what can be customized/configured, feel free to put in a feature request. See the [requesting features](Requesting-features) topic.
