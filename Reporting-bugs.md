@@ -10,11 +10,13 @@ functions with no parameters don't work.
 
 1. Check the [using mint](Using-mint) wiki page to make sure the behavior isn't intended
     - For our example, functions with no parameters is described and is supposed to work, but it doesn't
-2. Learn what you can about the bug (how to reproduce it, when/why it happens, etc.)
+2. Check [existing issues](https://github.com/Eric-McKinney/mint/issues) to see if anyone else has submitted a report for the same bug
+    - If an issue already exists, read it and add any additional information you may have in a comment and then you're done
+3. Learn what you can about the bug (how to reproduce it, when/why it happens, etc.)
     - Luckily in our example, a function with no parameters fails 100% of the time no matter the name of the function or previous inputs
-3. Create an issue on the [mint github](https://github.com/Eric-McKinney/mint) by clicking the "Issues" tab, click "New Issue" in the top right,
+4. Create an issue on the [mint github](https://github.com/Eric-McKinney/mint) by clicking the "Issues" tab, click "New Issue" in the top right,
   and then choose the "Bug report" template
-4. Fill out the template
+5. Fill out the template
     1. Replace "[BUG_CONTEXT_HERE]" in the title with a short description of the bug
     2. Fill out the description including details like what you were trying to do and what happened when you tried it
     3. Fill out the steps to reproduce. Be specific and make sure that it works when you follow them yourself
@@ -24,7 +26,7 @@ functions with no parameters don't work.
         - Include screenshots by simply pasting them into the text box
         - Format your report using [markdown syntax](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
         - Preview your report by clicking the "preview" tab at the top of the text box
-5. When the report is complete, click "Submit new issue" and you're done
+6. When the report is complete, click "Submit new issue" and you're done
 
 # Example report
 
