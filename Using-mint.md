@@ -3,3 +3,84 @@
 There are a few ways to use mint. Using mint without any arguments opens the mint shell where you can type out commands one at a time and see outputs as you go. Supplying mint with a file name will run mint on that file, evaluating each line and showing the output of assignment commands (anything with a = in it).
 
 # Features
+
+## Arithmetic
+
+Arithmetic in mint works just as you would expect it to.
+
+You can add numbers using `+`.
+
+```
+mint|> 2 + 4
+6
+```
+
+As many as you'd like, in fact.
+
+```
+mint|> 2 + 3 + 5 + 200
+210
+```
+
+Similarly, subtract numbers with `-`, multiply with `*`, and divide with `/`.
+
+```
+mint|> 100 - 23
+77
+mint|> 23 * 4
+92
+mint|> 144 / 12
+12
+```
+
+There are negative numbers.
+
+```
+mint|> 4 + -3
+1
+mint|> 3 - 7
+-4
+```
+
+Note that negative numbers have the `-` next to the number without a space and subtraction does not. \
+The below expressions are invalid for this reason.
+
+```
+mint|> 3 -7
+mint|> 2-1
+```
+
+Other than the previous distinction, operators can be surrounded with an arbitrary amount of space (including none). \
+All of the below expression are valid.
+
+```
+mint|> (1+24)/5*3
+15
+```
+
+There are also decimals which are rounded to 6 digits past the decimal point. 
+
+```
+mint|> 4.4 - 1.2
+3.200000
+mint|> 10 / 3
+3.333333
+```
+
+Chain as many as you'd like in combination and mint will follow proper order of operations.
+
+```
+mint|> 34 - 22 / 2 * 6 + 3
+-29
+```
+
+You can include parenthesis as well.
+
+```
+mint|> (34 - 22) / 2 * (6 + 3)
+54
+```
+
+## Variables
+
+## Functions
