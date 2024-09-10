@@ -25,10 +25,10 @@ mint|> 2 + 3 + 5 + 200
 Similarly, subtract numbers with `-`, multiply with `*`, and divide with `/`.
 
 ```
-mint|> 100 - 23
-77
-mint|> 23 * 4
-92
+mint|> 100 - 23 - 3 - 7
+67
+mint|> 23 * 4 * 2
+184
 mint|> 144 / 12
 12
 ```
@@ -56,6 +56,10 @@ All of the below expression are valid.
 ```
 mint|> (1+24)/5*3
 15
+mint|> 24              *          23       /           12      -            24
+22
+mint|> 44*4          /4
+44
 ```
 
 There are also decimals which are rounded to 6 digits past the decimal point. 
