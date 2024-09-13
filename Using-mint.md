@@ -87,4 +87,66 @@ mint|> (34 - 22) / 2 * (6 + 3)
 
 ## Variables
 
+Variables are used to store the result of evaluating an expression. \
+This can be just a number.
+
+```
+mint|> radius = 4
+radius: 4
+```
+
+Or it can be the result of a larger calculation.
+
+```
+mint|> mean = (1 + 4 + 5 + 1 + 4 + 6) / 6
+mean: 3.500000
+```
+
+Once a variable is assigned a value, it keeps its value until it is overwritten (by being assigned another value) or the file/shell ends.
+
+```
+mint|> x = 3
+x: 3
+mint|> x = 43
+x: 43
+```
+
+Variables can be used in any expression.
+
+```
+mint|> x = 5
+x: 5
+mint|> x * x + 1
+26
+```
+
+This includes the variable by itself in case you want to check the value.
+
+```
+mint|> y = 1
+y: 1
+mint|> y
+1
+```
+
+It also includes variable assignments.
+
+```
+mint|> length = 3
+length: 3
+mint|> width = 5 * length
+width: 15
+mint|> area = length * width
+area: 45
+```
+
+It even includes a variable's own reassignment.
+
+```
+mint|> value = 2.4
+value: 2.400000
+mint|> value = value * 2
+value: 4.800000
+```
+
 ## Functions
