@@ -165,6 +165,14 @@ Apply a function by using it's name followed by its arguments in parentheses.
 mint|> area(3, 6)
 18
 ```
+Similar to variables, put just the function name to see its value.
+
+```
+mint|> fn f(x) = x + 1
+f(x) = x + 1
+mint|> f
+f(x) = x + 1
+```
 
 It's worth noting that parameters are scoped to the function body of the function they belong to.
 
