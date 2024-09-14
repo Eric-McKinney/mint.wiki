@@ -150,3 +150,45 @@ value: 4.800000
 ```
 
 ## Functions
+
+Functions can be used to define calculations in terms of one or more variables, so they can be reused later. \
+Define a function with the `fn` keyword followed by the function name, parameters in parentheses in a comma separated list, and the function body.
+
+```
+mint|> fn area(length, width) = length * width
+area(length, width) = length * width
+```
+
+Apply a function by using it's name followed by its arguments in parentheses.
+
+```
+mint|> area(3, 6)
+18
+```
+
+It's worth noting that parameters are scoped to the function body of the function they belong to.
+
+```
+mint|> x = 5
+x: 5
+mint|> fn f(x) = x + 4
+f(x) = x + 4
+mint|> x
+5
+mint|> f(9)
+13
+```
+
+Higher order functions (functions that take other functions as arguments) are not currently supported. \
+However, function composition is supported.
+
+```
+mint|> fn f(x) = 3*x
+f(x) = 3 * x
+mint|> fn g(y) = y * (y - 1)
+g(y) = y * (y - 1)
+mint|> f(g(4))
+36
+mint|> fn h(z) = f(g(z))
+h(z) = 3 * z * (z - 1)
+```
