@@ -85,6 +85,29 @@ mint|> (34 - 22) / 2 * (6 + 3)
 54
 ```
 
+Exponents are also supported with the `^` operator.
+
+```
+mint|> 2^3
+8
+```
+
+Exponents also work with non-integer values.
+
+```
+mint|> 64^0.5
+8.000000
+mint|> 125^(1/3)
+5.000000
+```
+
+Larger expressions are fine too, but parenthesis are required.
+
+```
+mint|> (1 + 2 + 3)^(20 - 10 - 3^2)
+6
+```
+
 ## Variables
 
 Variables are used to store the result of evaluating an expression. \
@@ -199,4 +222,15 @@ mint|> f(g(4))
 36
 mint|> fn h(z) = f(g(z))
 h(z) = 3 * z * (z - 1)
+```
+
+## Comments
+
+Comments can be put at the end of any line or on a line by themselves using `#`.
+Anything put after the `#` will be ignored.
+
+```
+mint|> # this is a comment
+mint|> 3 * 4  # this is also a comment
+12
 ```
