@@ -1,8 +1,14 @@
 # Overview
 
-There are a few ways to use mint. Using mint without any arguments opens the mint shell where you can type out commands one at a time and see outputs as you go. Supplying mint with a file name will run mint on that file, evaluating each line and showing the output of assignment commands (anything with a = in it).
+There are a few ways to use mint:
+
+- Using mint without any arguments opens the mint repl where you can type out commands one at a time and see outputs as you go
+- Supplying mint with arguments will concatenate those arguments and evaluate them as one expression, printing the output
+- Using mint with input redirection (e.g. `mint < input_file`) will evaluate the file line by line, only printing the result of the last non-empty line
 
 # Features
+
+Each of the following features are explained with examples using the repl where inputs are preceded by the prompt, `mint|> `, and outputs (if there are any) are on the line immediately after without the prompt.
 
 ## Arithmetic
 
