@@ -45,7 +45,8 @@ When you are done, end the cli with `exit` or `quit`
 
 If you haven't already, move the mint executable out of the way before removing anything \
 `cd ..` \
-`rm -rf mint-main.zip mint-main`
+`rm -rf mint-main.zip mint-main` \
+Alternatively, you can remove just the object files and compiled tests (if you ran the test suite) with `make clean`
 
 # Steps (with git)
 
