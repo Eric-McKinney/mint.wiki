@@ -10,7 +10,7 @@ but the way the steps are followed will likely be different.
 - make
 - gcc
 - readline
-- unzip (or some other way to extract zip files) or git
+- git or unzip (or some other way to extract zip files)
 
 # Steps (without git)
 
