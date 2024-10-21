@@ -10,9 +10,9 @@ but the way the steps are followed will likely be different.
 - make
 - gcc
 - readline
-- unzip (or some other way to extract zip files)
+- unzip (or some other way to extract zip files) or git
 
-# Steps
+# Steps (without git)
 
 1. From the [github repo](https://github.com/Eric-McKinney/mint), click the "code" button.
 
@@ -31,7 +31,7 @@ but the way the steps are followed will likely be different.
 
 `make`
 
-5. Make sure mint is working by running a few commands in the cli
+5. Make sure mint is working by running a few commands in the cli or by running the test suite with `make runtests`
 
 `./bin/mint` \
 Try doing a few math operations \
@@ -46,3 +46,12 @@ When you are done, end the cli with `exit` or `quit`
 If you haven't already, move the mint executable out of the way before removing anything \
 `cd ..` \
 `rm -rf mint-main.zip mint-main`
+
+# Steps (with git)
+
+1. In the directory you want to install mint in, run `git clone https://github.com/eric-mckinney/mint.git`
+2. Run `cd mint && make` to compile mint
+3. Verify mint is working by either running `./bin/mint` and trying some arithmetic or by running the test suite with `make runtests`
+4. (optional) If mint is working, move it into some directory in your PATH (e.g. /usr/local/bin)
+5. (optional) After moving the mint executable out of ./bin, remove the object files and compiled tests with `make clean`
+6. (optional) Remove the source files with `cd .. && rm -rf ./mint`
