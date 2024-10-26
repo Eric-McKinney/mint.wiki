@@ -219,6 +219,36 @@ mint|> f(9)
 13
 ```
 
+It's also worth noting that any variables defined outside of a function will always reference their most recent definition.
+
+```
+mint|> x = 5
+x: 5
+mint|> fn f(y) = x * y + 1
+f(y) = x * y + 1
+mint|> f(2)
+11
+mint|> x = 3
+x: 3
+mint|> f(2)
+7
+```
+
+Same goes for functions.
+
+```
+mint|> fn f(y) = y + 1
+f(y) = y + 1
+mint|> g(z) = f(z) + 2*z
+g(z) = f(z) + 2 * z
+mint|> g(2)
+7
+mint|> fn f(y) = y
+f(y) = y
+mint|> g(2)
+6
+```
+
 Higher order functions (functions that take other functions as arguments) are not currently supported. \
 However, function composition is supported.
 
