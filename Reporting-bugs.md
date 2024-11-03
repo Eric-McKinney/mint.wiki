@@ -32,6 +32,9 @@ functions with no parameters crash mint (this has since been fixed).
 
 # Example report
 
+> [!NOTE]
+> Parts of the template may have changed since the screenshot below was taken, but the general idea is still the same.
+
 ![image](https://github.com/user-attachments/assets/861c03be-ff86-4e84-9263-23e8ffcdab31)
 
 ![image](https://github.com/user-attachments/assets/e0ae51ba-3a17-4e3f-b1f6-4712ff18b849)
