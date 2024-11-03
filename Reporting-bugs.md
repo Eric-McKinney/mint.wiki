@@ -6,14 +6,16 @@ Reporting bugs is the best way to bring attention to the problem. To report a bu
 # Steps
 
 To aid in your understanding, I will use an example bug and follow along with each step. The example bug will be that
-functions with no parameters don't work.
+functions with no parameters crash mint (this has since been fixed).
 
 1. Check the [using mint](Using-mint) wiki page to make sure the behavior isn't intended
-    - For our example, functions with no parameters is described and is supposed to work, but it doesn't
+    - For our example, a function is supposed to have one or more parameters, so we're giving an invalid function definition
+    - Despite our input being invalid, it should not crash mint, so we have a bug on our hands
 2. Check [existing issues](https://github.com/Eric-McKinney/mint/issues) to see if anyone else has submitted a report for the same bug
     - If an issue already exists, read it and add any additional information you may have in a comment and then you're done
 3. Learn what you can about the bug (how to reproduce it, when/why it happens, etc.)
     - Luckily in our example, a function with no parameters fails 100% of the time no matter the name of the function or previous inputs
+    - Even if you can't figure anything out, please document what you've tried and what happened
 4. Create an issue on the [mint github](https://github.com/Eric-McKinney/mint) by clicking the "Issues" tab, click "New Issue" in the top right,
   and then choose the "Bug report" template
 5. Fill out the template
