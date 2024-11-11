@@ -23,6 +23,10 @@ additional information, see the [requesting documentation](Requesting-documentat
 
 > Learn about mint's features and how to use them.
 
+### [Diagnosing errors](Diagnosing-errors)
+
+> Look up errors to understand their meaning and how to fix them
+
 ### [Customizing mint](Customizing-mint)
 
 > Learn how to modify mint's appearance or functionality.
