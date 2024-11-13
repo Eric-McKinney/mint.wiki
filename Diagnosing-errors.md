@@ -26,7 +26,7 @@ The reason that changing the number to a float/decimal fixes this issue (sometim
 
 When processing an input, the first step is to check that everything fits into "tokens" which basically is a means to enforce proper variable/function names and recognize keywords. For this error to occur something in the input is not following the expected format whether it be a single character or a improperly formatted variable name.
 
-The `...` are placeholders which will have real values in the error message which will help you identify the invalid token. The index starts at 0 with the first character in the input and increases by one for each character (including spaces and tabs).
+The `...` above are placeholders which will have real values in the error message which will help you identify the invalid token. The index starts at 0 with the first character in the input and increases by one for each character (including spaces and tabs).
 
 Perhaps the least obvious case for this error is a variable/function name (aka an ID) which doesn't follow the correct format. The correct format for IDs is any letter followed by any number of letters, numbers, or underscores.
 
@@ -35,6 +35,18 @@ Perhaps the least obvious case for this error is a variable/function name (aka a
 > `mint: error: (E0005) input is NULL`
 
 If after reading the input, somehow the input string is NULL and it goes unnoticed, this error occurs. This error should not occur under normal circumstances. If you get this error, then please submit a bug report as described [here](../Reporting-bugs).
+
+## E1001
+
+> `mint: error: (E1001) expected ... from remaining input "...", but got "..." instead`
+
+When matching an input to the format of an expression, if something unexpected is found (aka something that deviates from the expected format) then this error occurs. For example, if an input has an open parenthesis then mint will expect a closing parenthesis at some point and if it never finds one or it doesn't find one in time then this error will occur.
+
+The `...` above are placeholders which will be replaced with the parts of the input which doesn't follow the expected format.
+
+To resolve this error, try editing the part of the input as indicated by the error message as long as the resulting expression does what you originally wanted. Otherwise, consult the wiki page for [how to use mint](../Using-mint) to see how you might go about doing what you want to do.
+
+If you believe your input should not be causing this error, then please submit a bug report as described [here](../Reporting-bugs).
 
 # I don't see my error here, what gives?
 
