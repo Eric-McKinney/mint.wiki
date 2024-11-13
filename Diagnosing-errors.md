@@ -8,7 +8,7 @@ As an aside, if the error code is divisible by 5, then in all likelihood the err
 
 ## E0001
 
-> `mint: error: (E0001) int # does not fall within storable range of -9223372036854775808 to 9223372036854775807`
+> `mint: error: (E0001) int # does not fall within storable range of -9223372036854775808 to 9223372036854775807` \
 > `try declaring it as a float instead (i.e. #.0)`
 
 
