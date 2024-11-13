@@ -1,5 +1,41 @@
-# This page has not been written yet!
+# Overview
 
-I haven't gotten around to writing this page of the wiki yet. Sorry!
+Errors handled by mint should print an error message along the lines of `mint: error: (E1234) something bad happened` where `E1234` is the error code. Find these kind of errors below by their code for information on what went wrong and how to fix it. For easier navigation, use the sidebar on the right.
 
-If you have any suggestions, then please let me know by either [opening an issue](https://github.com/Eric-McKinney/mint/issues/new/choose) or by emailing me at ericmckinney.md@gmail.com
+If your error message does not follow this format, then congratulations you've found a bug! Please report it as described by the [reporting bugs](../Reporting-bugs) wiki page.
+
+As an aside, if the error code is divisible by 5, then in all likelihood the error is a result of a bug in the code and it should be reported. However, it's possible that this convention may not be followed as strictly in the future, so be sure to check the entry for the code to be sure.
+
+## E0001
+
+> `mint: error: (E0001) int # does not fall within storable range of -9223372036854775808 to 9223372036854775807`
+> `try declaring it as a float instead (i.e. #.0)`
+
+
+note: The `#` in the error above is just a placeholder. In the actual error message, the integer in question will be shown.
+
+The error explains pretty much everything, but to elaborate further, due to technical limitations the storable range of integers is as seen in the error. If a variable assignment for an integer falls outside of those bounds then there is no way to store it given the way mint is programmed. This holds true for the results of calculations as well, but if an overflow or underflow occurs a different error will take place.
+
+The reason that changing the number to a float/decimal fixes this issue (sometimes) is due to another technical detail. Floating point numbers are stored differently and have bounds of their own to worry about. This begs the question "Why not store everything as floats if the storable range is larger?" and the answer is because the math gets less precise. This is a quirk of how floating point numbers are represented by computers.
+
+## E0002
+
+> `mint: error: (E0002) invalid token starting with "..." at index ...`
+
+When processing an input, the first step is to check that everything fits into "tokens" which basically is a means to enforce proper variable/function names and recognize keywords. For this error to occur something in the input is not following the expected format whether it be a single character or a improperly formatted variable name.
+
+The `...` are placeholders which will have real values in the error message which will help you identify the invalid token. The index starts at 0 with the first character in the input and increases by one for each character (including spaces and tabs).
+
+Perhaps the least obvious case for this error is a variable/function name (aka an ID) which doesn't follow the correct format. The correct format for IDs is any letter followed by any number of letters, numbers, or underscores.
+
+## E0005
+
+> `mint: error: (E0005) input is NULL`
+
+If after reading the input, somehow the input string is NULL and it goes unnoticed, this error occurs. This error should not occur under normal circumstances. If you get this error, then please submit a bug report as described [here](../Reporting-bugs).
+
+## I don't see my error here, what gives?
+
+If your error doesn't have a code like `E1234`, then you've found a bug. Please report it as described [here](../Reporting-bugs).
+
+If your error does have a code like the ones discussed here, but there doesn't seem to be a section for it, then I probably just forgot to document it or haven't gotten around to it yet. Please submit a documentation request as described [here](../Requesting-documentation).
