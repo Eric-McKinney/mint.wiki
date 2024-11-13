@@ -11,7 +11,7 @@ functions with no parameters crash mint (this has since been fixed).
 1. Check the [using mint](Using-mint) wiki page to make sure the behavior isn't intended
     - For our example, a function is supposed to have one or more parameters, so we're giving an invalid function definition
     - Despite our input being invalid, it should not crash mint, so we have a bug on our hands
-    - If the feature is not described in the wiki, then it is not officially supported. If you think it should be, submit a [feature request](../Requesting-features) instead
+    - If the feature is not described in the wiki, then it is not officially supported. If you think it should be, submit a [feature request](Requesting-features) instead
 2. Check [existing issues](https://github.com/Eric-McKinney/mint/issues) to see if anyone else has submitted a report for the same bug or a similar bug
     - If an issue already exists, read it and add any additional information you may have in a comment and then you're done
 3. Learn what you can about the bug (how to reproduce it, when/why it happens, etc.)
