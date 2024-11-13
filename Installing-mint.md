@@ -1,18 +1,18 @@
-# Status quo
+## Status quo
 
 Currently, mint is more of a pet-project than anything official, so it isn't available from any package managers.
 It must be downloaded from the [github repo](https://github.com/Eric-McKinney/mint) and be built from source.
 The following steps are for linux systems. If you are using windows or mac, the numbered steps should be the same,
 but the way the steps are followed will likely be different.
 
-# Prerequisites
+## Prerequisites
 
 - make
 - gcc
 - readline
 - git or unzip (or some other way to extract zip files)
 
-# Steps (without git)
+## Steps (without git)
 
 1. From the [github repo](https://github.com/Eric-McKinney/mint), click the "code" button.
 
@@ -48,7 +48,7 @@ If you haven't already, move the mint executable out of the way before removing 
 `rm -rf mint-main.zip mint-main` \
 Alternatively, you can remove just the object files and compiled tests (if you ran the test suite) with `make clean`
 
-# Steps (with git)
+## Steps (with git)
 
 1. In the directory you want to install mint in, run `git clone https://github.com/eric-mckinney/mint.git`
 2. Run `cd mint && make` to compile mint
