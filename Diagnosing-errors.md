@@ -1,10 +1,12 @@
-## Overview
+# Overview
 
 Errors handled by mint should print an error message along the lines of `mint: error: (E1234) something bad happened` where `E1234` is the error code. Find these kind of errors below by their code for information on what went wrong and how to fix it. For easier navigation, use the sidebar on the right.
 
 If your error message does not follow this format, then congratulations you've found a bug! Please report it as described by the [reporting bugs](../Reporting-bugs) wiki page.
 
 As an aside, if the error code is divisible by 5, then in all likelihood the error is a result of a bug in the code and it should be reported. However, it's possible that this convention may not be followed as strictly in the future, so be sure to check the entry for the code to be sure.
+
+# Error codes
 
 ## E0001
 
@@ -34,7 +36,7 @@ Perhaps the least obvious case for this error is a variable/function name (aka a
 
 If after reading the input, somehow the input string is NULL and it goes unnoticed, this error occurs. This error should not occur under normal circumstances. If you get this error, then please submit a bug report as described [here](../Reporting-bugs).
 
-## I don't see my error here, what gives?
+# I don't see my error here, what gives?
 
 If your error doesn't have a code like `E1234`, then you've found a bug. Please report it as described [here](../Reporting-bugs).
 
