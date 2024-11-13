@@ -40,7 +40,7 @@ If after reading the input, somehow the input string is NULL and it goes unnotic
 
 > `mint: error: (E1001) expected ... from remaining input "...", but got "..." instead`
 
-When matching an input to the format of an expression, if something unexpected is found (aka something that deviates from the expected format) then this error occurs. For example, if an input has an open parenthesis then mint will expect a closing parenthesis at some point and if it never finds one or it doesn't find one in time then this error will occur.
+When checking an input's format from left to right, depending on the expression certain assumptions about the remaining input are made. Assumptions like if there is an open parenthesis then there should be a closing parenthesis at some point and some expression or parameter should be between them. If something appears which goes against this assumption then this error occurs.
 
 The `...` above are placeholders which will be replaced with the parts of the input which doesn't follow the expected format.
 
