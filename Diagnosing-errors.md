@@ -2,7 +2,7 @@
 
 Errors handled by mint should print an error message along the lines of `mint: error: (E1234) something bad happened` where `E1234` is the error code. Find these kind of errors below by their code for information on what went wrong and how to fix it. For easier navigation, use the table of contents on the right.
 
-If your error message does not follow this format, then congratulations you've found a bug! Please report it as described by the [reporting bugs](../Reporting-bugs) wiki page.
+If your error message does not follow this format, then congratulations you've found a bug! Please report it as described by the [reporting bugs](Reporting-bugs) wiki page.
 
 As an aside, if the error code is divisible by 5, then in all likelihood the error is a result of a bug in the code and it should be reported. However, it's possible that this convention may not be followed as strictly in the future, so be sure to check the entry for the code to be sure.
 
@@ -34,7 +34,7 @@ Perhaps the least obvious case for this error is a variable/function name (aka a
 
 > `mint: error: (E0005) input is NULL`
 
-If after reading the input, somehow the input string is NULL and it goes unnoticed, this error occurs. This error should not occur under normal circumstances. If you get this error, then please submit a bug report as described [here](../Reporting-bugs).
+If after reading the input, somehow the input string is NULL and it goes unnoticed, this error occurs. This error should not occur under normal circumstances. If you get this error, then please submit a bug report as described [here](Reporting-bugs).
 
 ## E1001
 
@@ -44,12 +44,12 @@ When checking an input's format from left to right, depending on the expression 
 
 The `...` above are placeholders which will be replaced with the parts of the input which doesn't follow the expected format.
 
-To resolve this error, try editing the part of the input as indicated by the error message as long as the resulting expression does what you originally wanted. Otherwise, consult the wiki page for [how to use mint](../Using-mint) to see how you might go about doing what you want to do.
+To resolve this error, try editing the part of the input as indicated by the error message as long as the resulting expression does what you originally wanted. Otherwise, consult the wiki page for [how to use mint](Using-mint) to see how you might go about doing what you want to do.
 
-If you believe your input should not be causing this error, then please submit a bug report as described [here](../Reporting-bugs).
+If you believe your input should not be causing this error, then please submit a bug report as described [here](Reporting-bugs).
 
 # I don't see my error here, what gives?
 
-If your error doesn't have a code like `E1234`, then you've found a bug. Please report it as described [here](../Reporting-bugs).
+If your error doesn't have a code like `E1234`, then you've found a bug. Please report it as described [here](Reporting-bugs).
 
-If your error does have a code like the ones discussed here, but there doesn't seem to be a section for it, then I probably just forgot to document it or haven't gotten around to it yet. Please submit a documentation request as described [here](../Requesting-documentation).
+If your error does have a code like the ones discussed here, but there doesn't seem to be a section for it, then I probably just forgot to document it or haven't gotten around to it yet. Please submit a documentation request as described [here](Requesting-documentation).
