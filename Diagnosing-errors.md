@@ -1,6 +1,6 @@
 # Overview
 
-Errors handled by mint should print an error message along the lines of `mint: error: (E1234) something bad happened` where `E1234` is the error code. Find these kind of errors below by their code for information on what went wrong and how to fix it. For easier navigation, use the sidebar on the right.
+Errors handled by mint should print an error message along the lines of `mint: error: (E1234) something bad happened` where `E1234` is the error code. Find these kind of errors below by their code for information on what went wrong and how to fix it. For easier navigation, use the table of contents on the right.
 
 If your error message does not follow this format, then congratulations you've found a bug! Please report it as described by the [reporting bugs](../Reporting-bugs) wiki page.
 
