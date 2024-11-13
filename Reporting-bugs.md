@@ -8,7 +8,7 @@ Reporting bugs is the best way to bring attention to the problem. To report a bu
 To aid in your understanding, I will use an example bug and follow along with each step. The example bug will be that
 functions with no parameters crash mint (this has since been fixed).
 
-1. Check the [using mint](../Using-mint) wiki page to make sure the behavior isn't intended
+1. Check the [using mint](Using-mint) wiki page to make sure the behavior isn't intended
     - For our example, a function is supposed to have one or more parameters, so we're giving an invalid function definition
     - Despite our input being invalid, it should not crash mint, so we have a bug on our hands
     - If the feature is not described in the wiki, then it is not officially supported. If you think it should be, submit a [feature request](../Requesting-features) instead
