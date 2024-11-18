@@ -45,7 +45,17 @@ Ensure that your input is following the proper format for variable/function name
 
 > `mint: error: (E0005) input is NULL`
 
-If after reading the input, somehow the input string is NULL and it goes unnoticed, this error occurs. This error should not occur under normal circumstances. If you get this error, then please submit a bug report as described [here](Reporting-bugs).
+### Notes
+
+This error should not occur under normal circumstances. It should not be possible to cause this error with a malformed input.
+
+### Cause
+
+If after reading the input, somehow the input string is NULL and it goes unnoticed, this error occurs.
+
+### Solution
+
+If you get this error, then please submit a bug report as described [here](Reporting-bugs).
 
 ## E1001
 
