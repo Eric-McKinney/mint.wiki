@@ -93,6 +93,22 @@ To resolve this error, try editing the part of your input that comes right befor
 
 If you believe your input should not be causing this error, then please submit a bug report as described [here](Reporting-bugs).
 
+## E1003
+
+> `mint: error: (E1003) malformed parameter "..."`
+
+### Notes
+
+The `...` in the error message above is a placeholder which will be replaced with the malformed parameter.
+
+### Cause
+
+Function definitions are expected to have at least one parameter. Multiple parameters should be given as a comma separated list. At the first sight of this format not being adhered to (within the part of the function definition for listing parameters), this error occurs and the part of the input where things went awry should be within the error message.
+
+### Solution
+
+Ensure that your function definition has at least one parameter and that all parameters are separated by a comma.
+
 # I don't see my error here, what gives?
 
 If your error doesn't have a code like `E1234`, then you've found a bug. Please report it as described [here](Reporting-bugs).
