@@ -41,6 +41,18 @@ When processing an input, the first step is to check that everything fits into "
 
 Ensure that your input is following the proper format for variable/function names (aka an ID) and numbers. The correct format for IDs is any letter followed by any number of letters, numbers, or underscores. Additionally, ensure that no illegal characters appear (these should be made obvious by the error message).
 
+## E0003
+
+> `mint: error: (E0003) name too long`
+
+### Cause
+
+A variable or function was given a name longer than the maximum allowed length. As of writing that is 50 characters.
+
+### Solution
+
+Use a shorter name.
+
 ## E0005
 
 > `mint: error: (E0005) input is NULL`
