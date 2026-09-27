@@ -121,6 +121,24 @@ Function definitions are expected to have at least one parameter. Multiple param
 
 Ensure that your function definition has at least one parameter and that all parameters are separated by a comma.
 
+## E1004
+
+> `mint: error: (E1004) incomplete expression`
+
+### Cause
+
+This error is caused when an operator (+,-,=, etc.) which requires two operands was only given the first operand.
+
+
+examples:
+> `4 +` \
+> `x =` \
+> `fn f(x) =`
+
+### Solution
+
+Provide a second operand to finish the expression.
+
 # I don't see my error here, what gives?
 
 If your error doesn't have a code like `E1234`, then you've found a bug. Please report it as described [here](Reporting-bugs).
