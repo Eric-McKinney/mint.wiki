@@ -5,7 +5,7 @@ Welcome to the mint wiki! This wiki strives to be a comprehensive guide to mint 
 ## What is mint?
 
 In a nutshell, mint is a command line calculator. It supports basic arithmetic as well as variables and functions.
-The name is an abbreviation for math interpreter (as in interpreted language).
+The name is an abbreviation for math interpreter.
 
 ## About this wiki
 
