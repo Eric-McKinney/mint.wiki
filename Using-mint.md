@@ -262,6 +262,37 @@ mint|> f(g(4))
 mint|> fn h(z) = f(g(z))
 h(z) = 3 * z * (z - 1)
 ```
+Functions can be redefined/overwritten the same way they were initially defined.
+
+```
+mint|> fn f(x) = x^2 + 2
+f(x) = x^2 + 2
+mint|> f(5)
+27
+mint|> fn f(x) = (x - 3)^3
+f(x) = (x - 3)^3
+mint|> f(4)
+1
+```
+
+Functions are not allowed to be recursive either by calling themselves or by calling functions that then call themselves (mutually recursive).
+
+```
+mint|> fn f(x) = x + 3
+f(x) = x + 3
+mint|> fn f(x) = f(x)
+mint: error: (E7009) function is infinitely recursive
+mint|> f(2)
+5
+mint|> fn g(y) = f(y)
+g(y) = f(y)
+mint|> g(2)
+5
+mint|> fn f(x) = g(x)
+mint: error: (E7009) function is infinitely recursive
+mint|> f(2)
+5
+```
 
 ## Comments
 
